@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-030708-4C0D-StackingLosingHooksOverLosingPartitions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every hook $\\Gamma_{r,c}$ and every nonempty integer partition $\\lambda$, if both $\\Gamma_{r,c}$ and $\\lambda$ are losing positions in normal-play CRIM and the stack $\\Gamma_{r,c}\\triangleleft\\lambda$ is defined, then $\\Gamma_{r,c}\\triangleleft\\lambda$ is losing.",
+          "title": "Stacking a losing hook over a losing CRIM partition (Conjecture 8)",
+          "value": "The conjecture asks whether stacking a losing hook over an arbitrary losing partition preserves the losing outcome whenever the operation is defined. It would give a way to construct new losing positions in normal-play CRIM."
+        },
+        "zh": {
+          "statement": "对任意钩形 $\\Gamma_{r,c}$ 和任意非空整数分拆 $\\lambda$，若 $\\Gamma_{r,c}$ 与 $\\lambda$ 都是正常玩法 CRIM 的必败局面，且堆叠 $\\Gamma_{r,c}\\triangleleft\\lambda$ 有定义，则 $\\Gamma_{r,c}\\triangleleft\\lambda$ 也是必败局面。",
+          "title": "在必败的 CRIM 分拆上堆叠必败钩形（猜想 8）",
+          "value": "这项猜想问的是，在堆叠有定义时，将必败钩形堆叠在任意必败分拆上是否保持必败。若成立，就能用已知的必败局面构造新的 CRIM 正常玩法必败局面。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Ina Bašić",
+          "Eric Gottlieb",
+          "Matjaž Krnc"
+        ],
+        "locator": "Section 5.1, Stacking partitions, Conjecture 8, printed page 19.",
+        "path": "README.md",
+        "prior_credit": "Ina Bašić, Eric Gottlieb, and Matjaž Krnc introduced partition stacking and posed this conjecture in the cited paper.",
+        "revision": "46f1c81d0a0e92752b604a7bc790774d1e87c33f",
+        "sha256": "3ca865fc341ed70b97278374a9a93fc0315037836f46bbd69f96fa5bb25dcaa5"
+      },
+      "state": "preparing",
+      "target_digest": "8764a9d145184f2e445817850343db1f1de2ac95b106c36194ece2aefe14c5c2"
+    }
+  }
 }
